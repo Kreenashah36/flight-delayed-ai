@@ -4,3 +4,6 @@ numpy
 shap
 scikit-learn
 google-genai
+xgboost
+requests
+lightgbm
